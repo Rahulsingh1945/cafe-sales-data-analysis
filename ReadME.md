@@ -1,0 +1,1 @@
+“How can the café increase revenue by identifying top-performing products and optimizing sales patterns across locations and payment methods, despite data quality issues?”
