@@ -125,6 +125,15 @@ WHERE total_spent IS NULL
 
 
 
+-- ============================================
+-- Step 13: create a csv file of after null
+-- ============================================
+copy (
+    SELECT * 
+    FROM transactions_clean
+) 
+TO 'C:\project list\cafe_sql\transactions_clean.csv' 
+WITH CSV HEADER;
 
 
 
